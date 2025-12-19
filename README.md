@@ -1,104 +1,67 @@
-# 🏦 Banking Application Frontend
+# Banking Application Frontend
 
-A modern, responsive, and secure web interface for the Banking Ledger Service. Built with **Vue 3** and **Vite**, featuring a premium "Glassmorphism" UI design.
+A web interface for the Banking Ledger Service, built with Vue 3 and Vite.
 
-## ✨ Features
+## Dependencies
 
-- **🔐 Authentication**: Secure User Registration and Login using JWT.
-- **📊 Dashboard Overview**: Real-time view of total balance and active accounts.
-- **💳 Account Management**:
-  - View multiple accounts (Savings, Giro, Deposit).
-  - Create new accounts (up to 5 per user).
-  - **Set Primary Account** functionality.
-- **💸 Transactions**:
-  - **Deposit**: Add funds to your accounts.
-  - **Withdraw**: Cash out from your accounts.
-  - **Transfer**: Send money to other users instantly.
-- **📝 History & Details**:
-  - Comprehensive transaction history log.
-  - Detailed transaction modal showing sender/receiver usernames and timestamps.
-- **🎨 Modern UI**:
-  - Fully responsive design.
-  - Glassmorphism aesthetic with blurred backdrops and gradients.
-  - Smooth animations and transitions.
-  - Interactive icons using `lucide-vue-next`.
+This frontend application requires the backend service to be running. Please ensure you have set up and started the backend repository:
 
-## 🛠️ Technology Stack
+**Backend Repository:** [https://github.com/firdanbash/banking-ledger-service](https://github.com/firdanbash/banking-ledger-service.git)
 
-- **Framework**: [Vue.js 3](https://vuejs.org/) (Composition API & Script Setup)
-- **Build Tool**: [Vite](https://vitejs.dev/)
-- **State Management**: [Pinia](https://pinia.vuejs.org/)
-- **Routing**: [Vue Router](https://router.vuejs.org/)
-- **HTTP Client**: [Axios](https://axios-http.com/)
-- **Icons**: [Lucide Vue Next](https://lucide.dev/)
-- **Styling**: Vanilla CSS (Custom design system, Variables, Flexbox/Grid)
+## Features
 
-## 🚀 Getting Started
+- **Authentication**: JWT-based login and registration.
+- **Dashboard**: Account overview and balance display.
+- **Account Operations**:
+  - Create multiple accounts (Savings, Giro, Deposit).
+  - Set primary account.
+  - View account details.
+- **Transactions**:
+  - Deposit, Withdraw, and Transfer functionality.
+  - Transaction history with details.
 
-### Prerequisites
+## Technology Stack
 
-- [Node.js](https://nodejs.org/) (v16 or higher)
-- Backend Service running on `http://localhost:9000` (See [Banking Ledger Service](../banking-ledger-service/README.md))
+- **Vue.js 3**
+- **Vite**
+- **Pinia** (State Management)
+- **Axios** (API Client)
+- **Vanilla CSS**
 
-### Installation
+## Getting Started
 
-1. Clone the repository:
+1. **Setup Backend**
+   Clone and run the backend service first. Refer to the [backend repository](https://github.com/firdanbash/banking-ledger-service.git) for instructions.
+
+2. **Clone Frontend**
 
    ```bash
    git clone https://github.com/firdanbash/frontend-banking-vue.git
    cd frontend-banking-vue
    ```
 
-2. Install dependencies:
+3. **Install Dependencies**
 
    ```bash
    npm install
    ```
 
-3. Run the development server:
+4. **Run Development Server**
 
    ```bash
    npm run dev
    ```
 
-4. Open your browser at `http://localhost:5173`.
+5. **Access Application**
+   Open `http://localhost:5173` in your browser.
 
-## 📁 Project Structure
+## Project Structure
 
-```
-src/
-├── components/          # Reusable UI components
-│   ├── CreateAccountModal.vue
-│   ├── TransactionModal.vue
-│   └── TransactionDetailModal.vue
-├── stores/              # Pinia state stores
-│   ├── auth.js          # Authentication state
-│   └── account.js       # Banking data state
-├── views/               # Page views
-│   ├── LoginView.vue
-│   ├── RegisterView.vue
-│   └── DashboardView.vue
-├── router/              # Route definitions
-├── api.js               # Axios instance configuration
-├── style.css            # Global styles and variables
-├── App.vue              # Root component
-└── main.js              # Application entry point
-```
+- `src/views`: Application pages (Login, Dashboard, etc.)
+- `src/components`: Reusable UI components.
+- `src/stores`: Pinia state management modules.
+- `src/api.js`: Axios configuration.
 
-## 🔒 Security
+## License
 
-- **JWT Storage**: Tokens are securely stored in `localStorage` for session persistence.
-- **Protected Routes**: Navigation guards ensure only authenticated users access the dashboard.
-- **Error Handling**: Graceful handling of API errors and edge cases.
-
-## 🤝 Contributing
-
-1. Fork the repository.
-2. Create your feature branch (`git checkout -b feature/AmazingFeature`).
-3. Commit your changes (`git commit -m 'Add some AmazingFeature'`).
-4. Push to the branch (`git push origin feature/AmazingFeature`).
-5. Open a Pull Request.
-
----
-
-Made with ❤️ by [Firdan](https://github.com/firdanbash)
+This project is open source.
